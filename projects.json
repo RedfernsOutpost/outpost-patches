@@ -182,6 +182,60 @@
     ]
   },
   {
+    "id": "bracken",
+    "title": "Bracken for Lemmy",
+    "kind": "App",
+    "platform": "iPhone · iPad · Mac",
+    "status": "Coming soon to the App Store",
+    "requires": "iOS 18, iPadOS 18 or macOS 15 or later, and an account on any Lemmy instance (or browse as a guest)",
+    "appCategory": "Social Networking",
+    "searchTitle": "Bracken for Lemmy: A Fast, Private Lemmy App for iPhone, iPad and Mac",
+    "searchDescription": "Bracken is a native Lemmy app for iPhone, iPad and Mac. Short and long swipes, multiple accounts and instances, encrypted chat through Matrix. No ads, no trackers, no analytics.",
+    "summary": "A fast, private Lemmy app for iPhone, iPad and Mac. Swipe to vote, read threads that flow, no ads and no tracking.",
+    "description": "Lemmy is a link and discussion site made of many independent servers called instances. Bracken is a native app for it, written in SwiftUI, that brings the quick, swipe driven browsing of the classic iPhone link apps to the fediverse.\n\nIt talks only to the Lemmy instances you choose. There are no ads, no analytics and no crash reporting, and Redfern's Outpost runs no servers for it. Your password is never stored, and tracking tags are stripped from links before you open them.\n\nSprout, the lemming in a fiddlehead hat, keeps watch on the home screen.",
+    "features": [
+      "Short and long swipes on posts and comments: vote, save, reply, hide or collapse",
+      "Swipe right anywhere to go back",
+      "Several accounts on several instances, or browse as a guest",
+      "Threads with collapsible comments",
+      "Inbox for replies, mentions and messages",
+      "Encrypted chat through Matrix with anyone who lists a Matrix ID",
+      "Report, block and filter, with mature content off by default",
+      "Face ID app lock and tracking tags stripped from links",
+      "Delete your account without leaving the app",
+      "Accent colors, dark mode and an alternate app icon",
+      "A built in user guide"
+    ],
+    "cover": "/projects/bracken/icon.png",
+    "coverStyle": "icon",
+    "screenshots": [
+      "/projects/bracken/01-feed.jpg",
+      "/projects/bracken/02-swipe.jpg",
+      "/projects/bracken/03-thread.jpg",
+      "/projects/bracken/04-inbox.jpg",
+      "/projects/bracken/05-privacy.jpg",
+      "/projects/bracken/06-appearance.jpg"
+    ],
+    "screenshotNote": "Screenshots show Bracken's demo mode, with made up communities and people.",
+    "smooth": true,
+    "coverSmooth": true,
+    "note": "Bracken is an independent app and is not affiliated with the Lemmy project or any Lemmy instance. What people post belongs to them and to their instance.",
+    "links": [
+      {
+        "label": "User guide",
+        "url": "https://redfernsoutpost.github.io/Bracken/guide/"
+      },
+      {
+        "label": "Support",
+        "url": "https://redfernsoutpost.com/bracken/"
+      },
+      {
+        "label": "Privacy policy",
+        "url": "https://redfernsoutpost.com/bracken/privacy/"
+      }
+    ]
+  },
+  {
     "id": "packmule",
     "title": "Packmule",
     "kind": "App",
